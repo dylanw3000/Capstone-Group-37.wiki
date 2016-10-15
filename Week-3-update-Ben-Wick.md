@@ -1,0 +1,1 @@
+This week we learned a lot more about our project. We did some research on cameras that we might use for our project. We also worked on our abstract and problem statement. Next week, we plan on continuing our research and hope to come up with a list of possible cameras we can use.
