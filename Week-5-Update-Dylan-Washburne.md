@@ -1,0 +1,3 @@
+This last week was kind of hectic, but due to a lot of factors not directly influenced by this class.  Apart from us redoing the problem statement and making a requirements document, I also had 2 midterms on the same day, so you know... everything suffered just a bit.
+
+On a happy note, now that we've got all this out of the way we can finally start actually doing hard work on the project.  And yes, this means actually selecting a camera to use, just as I said 3 weeks ago.  That has been our client's number one request to us and we haven't been able to do it very well due to mass overlap in time where we can be together, and documents that need to get done.
