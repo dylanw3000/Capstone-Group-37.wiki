@@ -1,0 +1,3 @@
+This week was terrible for me because of non-capstone reasons.  As far as capstone itself goes, this week was fairly uneventful, as we mostly did edits to the requirements document.  I did personally look a little into cameras and object tracking, but I still have no concrete idea what would be best overall for our purposes.
+
+We really need to get the type of camera locked down.  Whatever work we get next week is hopefully trivial so we can, as a group, come together and finally research that.
