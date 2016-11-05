@@ -1,0 +1,3 @@
+This week we went and got feedback from Kirsten and our TA, Jon to improve our requirements document. Overall we got some really good feedback to improve the document. We all sat down and worked more on the document. We were unable to finish the final signed draft by Friday. However, we did finish our final copy and we just need to send it over to Alex to confirm and sign it. Once we hear back from him we'll be able to sign and turn in our hard copy.
+
+So far we haven't really ran into any major issues. Our biggest issue is probably finding meeting times where were all available to meet because of our busy schedules. Other than that our team is making good project and i'm proud of the work we've done so far.
