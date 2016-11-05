@@ -9,3 +9,12 @@ Team, I need to know what camera you will need to start the project with. let me
 Dylan Washburne: https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-4-Updates-Dylan-Washburne  
 Alex Bailey: https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-4-Alex-Bailey-Update  
 Ben Wick: https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-4-update-Benjamin-Wick
+
+Week 5
+Ben Wick: https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-5-update-Benjamin-Wick
+Dylan Washburne:https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-5-Update-Dylan-Washburne
+
+Week 6
+Ben Wick: https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-6-update-Ben-Wick
+Dylan Washburne: https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-6-Update-Dylan-Washburne
+Alex Bailey: https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-6-Alex-Bailey-Update
