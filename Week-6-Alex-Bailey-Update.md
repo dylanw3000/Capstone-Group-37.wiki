@@ -1,0 +1,1 @@
+This week, we polished up our requirements document with feedback from our TA Jon Dodge and Professor Kirsten Winters. We are sending our client the requirements document for his input and signature. Next week we will be writing out tech reviews. There were no problems.
