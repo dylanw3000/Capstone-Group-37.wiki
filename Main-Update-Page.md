@@ -18,3 +18,6 @@ Week 6
 Ben Wick: https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-6-update-Ben-Wick  
 Dylan Washburne: https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-6-Update-Dylan-Washburne  
 Alex Bailey: https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-6-Alex-Bailey-Update  
+
+Week 7
+Alex Bailey: https://github.com/dylanw3000/Capstone-Group-37/wiki/_new  
