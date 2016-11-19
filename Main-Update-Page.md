@@ -20,4 +20,4 @@ Dylan Washburne: https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-6-Upd
 Alex Bailey: https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-6-Alex-Bailey-Update  
 
 Week 7
-Alex Bailey: https://github.com/dylanw3000/Capstone-Group-37/wiki/_new  
+https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-7-Alex-Bailey-Update
