@@ -1,0 +1,3 @@
+This week was a nice slap in the face to me for our writing.  A lot was done between Sunday and Wednesday to make the tech review actually happen.  For me, though, I most hustled in redoing our citations, and even that I know wasn't properly done, since /cite didn't want to work for me.
+
+Upcoming, more documents to be done.  Yay, more writing!  Sorry that was sarcastic, but it's how I deal with being mad at myself over the last week.  Writing isn't particularly hard, and I see the applications ot all the assignments, so I don't really mind the writing all that much.
