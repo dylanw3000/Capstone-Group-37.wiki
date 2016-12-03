@@ -1,0 +1,3 @@
+The previous week was mostly us completing the requirements document.  This took less time than anticipated, but only because it required us to understand everything before we could actually start, which means the combined time was much longer.  We also did a little work towards the progress report, but there's still a long way to go on that.
+
+Coming up, we must finish the progress report.  After that, we can actually begin on the project itself over winter break.  I anticipate we will group a little, but much of what we have to do requires all of us here.  Our first steps to get setup complete I anticipate will take a few weeks.
