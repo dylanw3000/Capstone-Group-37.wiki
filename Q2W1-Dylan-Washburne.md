@@ -1,0 +1,3 @@
+Winter break didn't really do anything for our project's completion, since we didn't meet up.  We all seem to remember everything with good detail though, so there was no loss either.
+
+We have researched stereoscopic cameras, and found that the market is somewhat cornered to models which have a maximum range of 20m.  In fact, most only reach about 3m away, because the major market is peoples' living rooms.  Our initial goal of 100m is not going to happen unless we construct it ourselves.  That said, we have reevaluated how much we need to track every object in a football stadium, and while a bit more range would be welcome, 20m would satisfy our needs well.  We are hoping we can update our requirements to reflect that.
