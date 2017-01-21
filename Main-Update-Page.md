@@ -37,4 +37,7 @@ Alex Bailey: https://github.com/dylanw3000/Capstone-Group-37/wiki/Week-11-Alex-B
 QUARTER 2
 
 Week 1  
-Alex Bailey: https://github.com/dylanw3000/Capstone-Group-37/wiki/Q2W1-Alex-Bailey-Update 
+Alex Bailey: https://github.com/dylanw3000/Capstone-Group-37/wiki/Q2W1-Alex-Bailey-Update  
+
+Week 2  
+Alex Bailey: https://github.com/dylanw3000/Capstone-Group-37/wiki/Q2W2-Alex-Bailey-Update  
