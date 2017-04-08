@@ -65,3 +65,9 @@ Alex Bailey: https://github.com/dylanw3000/Capstone-Group-37/wiki/Q2W9-Alex-Bail
 
 week 10  
 Alex Bailey: https://github.com/dylanw3000/Capstone-Group-37/wiki/Q2W10-Alex-Bailey-Update  
+
+
+QUARTER 3  
+
+week 1  
+Alex Bailey: https://github.com/dylanw3000/Capstone-Group-37/wiki/Q3W1-Alex-Bailey-Update  
