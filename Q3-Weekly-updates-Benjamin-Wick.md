@@ -4,4 +4,4 @@ This week we're able to start tracking red objects and recording their X and Y c
 
 **Week 2**
 
-So far this week we combined our depth map and our tracking into one main program. We ran into some issues where we needed to convert the bitmap image to a EmguCV MAT object so we can apply the tracking onto the image being captured from the Kinect. We figured this out and now we have Dylan doing some more research on the speed calculations.
+So far this week we combined our depth map and our tracking into one main program. We ran into some issues where we needed to convert the bitmap image to a EmguCV MAT object so we can apply the tracking onto the image being captured from the Kinect. We figured this out and now we have Dylan doing some more research on the speed calculations. We split up roles to revamp the tracking, maybe using haar cascades, and we also have Alex and Dylan working on the speed algorithm.
