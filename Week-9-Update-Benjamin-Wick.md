@@ -1,1 +1,0 @@
-This week we mainly just worked on the design document. The document is due in two weeks so hopefully we're able to get a good start and not have to work on everything last minute. Our goal because the document needs to be signed, is to have it done I think by Wednesday next week.
