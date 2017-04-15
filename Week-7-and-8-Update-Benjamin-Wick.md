@@ -1,2 +1,0 @@
-Week 7 and 8:
-We did a lot more research this week about cameras and what we'll need to do our project as well as our tech review. We made a lot of progress with researching things. After this week I have a lot better of an idea of what we will need and how we will finish our project. We started working on our tech review and though we did start later than I would hope because we struggled finding out 9 different topics we managed to finish on time.
