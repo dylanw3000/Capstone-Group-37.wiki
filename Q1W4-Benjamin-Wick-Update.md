@@ -1,1 +1,0 @@
-This week we got our camera and we began working on the user interface. We have to update our requirements and tech review. We plan on having a skeleton on the user interface done and able to receive video input by next week.
