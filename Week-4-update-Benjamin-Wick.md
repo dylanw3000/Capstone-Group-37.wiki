@@ -1,3 +1,0 @@
-This last week we were told we had re-do our problem statements. We sent our problems statement to our TA and we also heard back from our instructor. We got a lot of good feed back so we plan on working on it this weekend and sending our final copy our client get it signed.
-
-Meanwhile, we've also been researching cameras and are trying to learn more about which camera would be best for our project.
