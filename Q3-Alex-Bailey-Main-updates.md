@@ -7,3 +7,15 @@ This week we were able to get the object tracking working with the Kinect camera
 Next week we will finish adding the finding depth of the center of the object.  
 
 One problem that we aren't entirely sure about is that if too much red enters the frame then the camera will not update, but as soon as the red leaves the frame, the camera is fine. Luckily, it works fine when only one ball of red is in the frame, so this will work for our needs, but we are also looking into Haar cascades, which would hopefully remove this problem.  
+
+Timestamp:  https://github.com/dylanw3000/Capstone-Group-37/wiki/Q3W2-Alex-Bailey-timestamp
+
+Week 3  
+
+This week we mainly worked on a surprising error where only Ben's computer was able to run the Kinect. We also had the poster review session with professor Kirsten and were able to get some good feedback.  
+
+Next week we will probably abandon trying to fix the error due to the limited amount of time till the code freeze. Instead we will focus on the speed algorithm.
+
+Currently we have the problem that we fear that we may not have enough time to complete all the things in our requirements document, such as the recording an play back, so we will talk to our client in order to identify the most important aspects of the project. 
+
+Timestamp: https://github.com/dylanw3000/Capstone-Group-37/wiki/Q3W3-Alex-Bailey-timestamp  
