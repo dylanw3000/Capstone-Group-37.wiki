@@ -13,3 +13,11 @@ This week we received some small red stress balls to work with as objects for th
 We also did poster reviews for extra credit in Kirsten's office.  To be frank, we knew our poster was a bit terrible going in.  That said, we got extremely good feedback from the other group on how specifically to improve the poster.  I feel we can make it look good by expo, so I am happy with the meeting.
 
 I am still worried that we may not be able to fix everything by expo.  I don't exactly have a plan for us being unable to do this, but it is my largest current concern for this project.
+
+Week 4:
+
+This week, we completed a method to take the xy coordinates in the color image, the image which does the object recognition and tracking, and use those coordinates to look up the z distance away from the camera through the corresponding coordinates in the depthmap.  This allows us to automatically locate the center of an object, and determine its precise point in space every frame.
+
+From there, I was able to integrate some formulas to calculate velocity, half through knowing the Pythagorean theorem, and half through fiddling with data of a tracked ball at various depths to understand how many pixels it translates horizontally, based on its distance from the camera.  Naturally, an object farther away travels fewer pixels horizontally than an object up close, when translating the same distance in the real world.
+
+Coming up, we still need to hammer out a few issues before the code freeze.  We are also actively working on touching up the poster before it gets turned in.  We have already gained client approval, but we are looking for more minor isues at this point like visual spacing of text boxes (and only to a minor degree, nothing that would change the poster in any significant manner).
