@@ -1,4 +1,4 @@
-**separate updates pages will be available for timestamp reasons
+**separate updates pages will be available for timestamp reasons**
 
 Week 2  
 
@@ -19,3 +19,11 @@ Next week we will probably abandon trying to fix the error due to the limited am
 Currently we have the problem that we fear that we may not have enough time to complete all the things in our requirements document, such as the recording an play back, so we will talk to our client in order to identify the most important aspects of the project. 
 
 Timestamp: https://github.com/dylanw3000/Capstone-Group-37/wiki/Q3W3-Alex-Bailey-timestamp  
+
+Week 4  
+
+This week we were able to get speed tracking working and displaying in a text box. We also made a final draft of the poster and had it approved by our client.
+
+Next week we're going to get recording and the text output file working, should be in time for the Code freeze.
+
+The only problem we had is that for some reason my computer has trouble running the recording software, whereas my teammates computers don't seem to have a problem. Mine will show the text of the balls position but won't show the video. However, if I remove enough code from our speed tracking function, it will show up.
