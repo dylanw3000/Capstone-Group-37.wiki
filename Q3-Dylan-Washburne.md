@@ -21,3 +21,11 @@ This week, we completed a method to take the xy coordinates in the color image, 
 From there, I was able to integrate some formulas to calculate velocity, half through knowing the Pythagorean theorem, and half through fiddling with data of a tracked ball at various depths to understand how many pixels it translates horizontally, based on its distance from the camera.  Naturally, an object farther away travels fewer pixels horizontally than an object up close, when translating the same distance in the real world.
 
 Coming up, we still need to hammer out a few issues before the code freeze.  We are also actively working on touching up the poster before it gets turned in.  We have already gained client approval, but we are looking for more minor isues at this point like visual spacing of text boxes (and only to a minor degree, nothing that would change the poster in any significant manner).
+
+Week 5:
+
+Code freeze hit on Monday.  We were working nearly until the deadline to submit what we felt could be a "complete" product.  Granted, we completed most everything before this point, but the last-minute things were more of the small-scale issues which we felt should be featured in a "release".
+
+We also submitted the poster and completed all the individual paperwork required to present at the expo.  It was really just busywork, so it was completed in good time.
+
+Since the code freeze hit and we have essentially "submitted" our project, we have actually let ourselves not meet up as often this week.  I believe this to be a temporary measure, partially because there are also midterms, but we will be working again to complete the grading assessment paperwork before that is due.  We plan to meet over the weekend to bang most of that out.
