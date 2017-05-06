@@ -13,3 +13,7 @@ This week I worked on trying to use haar cascades but after more research I read
 **Week 4**
 
 This week we made a lot of progress. We finished up our poster as well as almost completed our speed algorithm. We are really close to wrapping up before the code freeze. We still have a few more features to work on including text file output. We decided that video recorded playback isn't really feasible right now because we are comparing images instead of recording a video. One problem we still are encountering is creating the development environment on systems other than mine. This is something we plan on fixing and we will also create a step by step compiling instruction so that ideally any system can compile our program. We also will work vigorously to finish outputting to a text file.
+
+**Week 5**
+
+This week we made some good progress on the project entering the code freeze. We finished up saving the information to the text file. The only problem I would say is the tech review. I think there was miss understanding about having elements from the tech review as actual requirements for our project. I didn't anticipate that things in the tech review were going to be graded in our final project, only thought it was the requirements document, so that was a little strange. Other than that We plan on getting started with our midterm project report.
