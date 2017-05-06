@@ -30,3 +30,13 @@ The only problem we had is that for some reason my computer has trouble running 
 
 Timestamp: https://github.com/dylanw3000/Capstone-Group-37/wiki/Q3W4-Alex-Bailey-timestamp  
 
+Week 5  
+
+This week we tested the speed function. We also had the program output a text file of the data. We also started the recording process, but for some reason this caused problems with the live feed.
+
+Next week we are going to work on the midterm report and recording feature.
+
+No problems.
+
+Timestamp: https://github.com/dylanw3000/Capstone-Group-37/wiki/Q3W5-Alex-Bailey-Timestamp
+
