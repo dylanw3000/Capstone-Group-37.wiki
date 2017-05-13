@@ -29,3 +29,9 @@ Code freeze hit on Monday.  We were working nearly until the deadline to submit 
 We also submitted the poster and completed all the individual paperwork required to present at the expo.  It was really just busywork, so it was completed in good time.
 
 Since the code freeze hit and we have essentially "submitted" our project, we have actually let ourselves not meet up as often this week.  I believe this to be a temporary measure, partially because there are also midterms, but we will be working again to complete the grading assessment paperwork before that is due.  We plan to meet over the weekend to bang most of that out.
+
+Week 6:
+
+No major breakthroughs have happened this week.  To be brutally concise, we have not worked on the actual project in any significant capacity.  This is mostly because of other events in each of our lives, notably midterms.  It is also notably because we have been working on the "midterm" progress report.
+
+The midterm still has to be completed.  We are catching back up on the paperwork to reflect our actual state of affairs, relative to the previous progress report last quarter.  Unlike the last 6 months, we actually have a product to show off for this.  This will likely lead to more time spent making the video, to represent what has been completed.
