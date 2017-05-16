@@ -21,3 +21,7 @@ This week we made some good progress on the project entering the code freeze. We
 **Week 6**
 
 This week we mainly focused on documentation and our midterm progress report. We started working on our written document and mostly finished it with the exception of adding in a few images. We haven't ran into any problems this week as we haven't done much to the program itself. We plan on doing the video in the next few days.
+
+**Week 7**
+
+This week all we did was wrap our midterm presentation as well as prep for the engineering expo. We had to create a video of our demo. We also haven't ran into any issues yet. Next we simply await instructions on our next assignment from Kevin.
