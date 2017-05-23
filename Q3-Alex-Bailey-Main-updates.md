@@ -44,7 +44,6 @@ Timestamp: https://github.com/dylanw3000/Capstone-Group-37/wiki/Q3W5-Alex-Bailey
 Week 6  
 
 
-
 This week we began the midterm report paper and video.  
 
 Next week we are going to finish our report and then we are going to make sure that our project is ready for the expo display and record a video in case we have trouble doing a live demo during expo.  
@@ -52,3 +51,15 @@ Next week we are going to finish our report and then we are going to make sure t
 No problems.  
 
 Timestamp: https://github.com/dylanw3000/Capstone-Group-37/wiki/Q3W6-Alex-Bailey-timestamp
+
+
+
+Week 7
+
+This week we finished the paperwork for the progress report, made a demo for expo, and went to expo.  
+
+Next week we are going to start the 3 writing assignments.
+
+No problems.
+
+Timestamp: https://github.com/dylanw3000/Capstone-Group-37/wiki/Q3W7-Alex-Bailey-Timestamp
