@@ -25,3 +25,26 @@ This week we mainly focused on documentation and our midterm progress report. We
 **Week 7**
 
 This week all we did was wrap our midterm presentation as well as prep for the engineering expo. We had to create a video of our demo. We also haven't ran into any issues yet. Next we simply await instructions on our next assignment from Kevin.
+
+**Week 8**
+
+_If you were to redo the project from Fall term, what would you tell yourself?_
+I would first tell myself to set realistic expectations in the beginning. At first I feel as if didn't really have an idea of what we would be capable of or not capable of and we ended up overshooting on requirements. We ended up having to scale down.
+
+_What's the biggest skill you've learned?_
+I think the biggest skill I learned from this is the ability to go out and find certain information I need to make a project with no previous knowledge. I also learned how to make a program using .NET and visual studios which I think is a great skill to know.
+
+_What skills do you see yourself using in the future?_
+Depending on where I work I can see myself using visual studios, ability to use external libraries, and creating things with .NET. No matter where I work, this project helped me develop my soft skills. It helped teach me more about working in a team, writing documents, and just the process of development in general.
+
+_What did you like about the project, and what did you not?_
+I liked how our project was really flexible and more so a proof of concept instead of dealing with the stress of creating a marketable product. I did not like how the project relied so heavily on hardware. Certain computers had different performance rates and we weren't able to solve it.
+
+_What did you learn from your teammates?_
+My teammates were awesome and I enjoyed working with them. I learned how to communicate and also how to manage time within a team environment. We all were so busy with other classes as well that we had to utilize time we did have to work on the project together.
+
+_If you were the client for this project, would you be satisfied with the work done?_
+Yes I would be.
+
+_If your project were to be continued next year, what do you think needs to be working on?_
+I think the tracking algorithm can be worked on to further track different objects and track objects more accurately.
