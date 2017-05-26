@@ -35,3 +35,23 @@ Week 6:
 No major breakthroughs have happened this week.  To be brutally concise, we have not worked on the actual project in any significant capacity.  This is mostly because of other events in each of our lives, notably midterms.  It is also notably because we have been working on the "midterm" progress report.
 
 The midterm still has to be completed.  We are catching back up on the paperwork to reflect our actual state of affairs, relative to the previous progress report last quarter.  Unlike the last 6 months, we actually have a product to show off for this.  This will likely lead to more time spent making the video, to represent what has been completed.
+
+Week 7:
+
+Expo happens this week.  I think we are as prepared as we will ever be, and I'm honestly just waiting for it to be over.  I am sure within 90% tolerance that it will go smoothly, with probably a couple of people causing minor trouble, but nothing showstopping.
+
+Week 8:
+
+Expo was last week.  Overall I would say it went about as well as expected, though I do wish in retrospect I had packed some different shoes, more aligned to standing in place.  Since then, we have not met up in any major capacity regarding capstone, even though we still meet for other class projects.  I don't know about Alex and Ben, but I think we are all fairly satisfied with how the expo went.
+
+Looking back, there are a number of things I would have done differently this term.  For whoever is reading this, this is where I am beginning the retrospective questions.
+
+If I were to redo this from the fall term, I wouldn't change much from the fall term until we hit the requirements document.  There, I would say that we should have promised way less.  Of course, we slashed it down to a moderate size as time passed, which I would also say is the biggest thing I learned.  I never before realized how often people in the industry would have to go back and tell the client they were cutting features.
+
+In the future, I can see myself using a number of the delegation skills I honed over this term.  My programming skills weren't really the largest factor over the project, though I did learn a few new things.  Rather, the ability to work with the team and figure out the work loads was the most important skill I had to use nearly every time we met.  I suppose you can also say this is what I learned from my teammates, because I can confidently say that all of my notable gains in skill from this project came from interacting with the team.
+
+I liked that the project was truly us building an application from the ground up, with no preexisting code base, though that's a double edged sword because I know any job I acquire will want me to implement on an existing system instead of building my own, and I would have preferred to work on something existing so I could get more real experience.
+
+If I were the client for the project, I am not sure if I would be satisfied with the work done.  On the one hand, we delivered a working proof-of-concept at the quality you might expect from recruiting random college undergrads who have never had a job, but simultaneously we could have created something of higher quality that runs better with better market applications.  Though, I also think the project itself wasn't exactly that aimed at top-end market applications anyway.
+
+Were this project to be continued next year, I think they could get good progress by optimizing the object recognition algorithm because that's where all the processing is going, and from there expanding the objects it can recognize.  They could even scale up to a higher quality camera with higher range to expand the applications the product would be viable in.
