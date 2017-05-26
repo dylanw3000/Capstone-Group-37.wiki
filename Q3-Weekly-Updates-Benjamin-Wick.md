@@ -27,6 +27,7 @@ This week we mainly focused on documentation and our midterm progress report. We
 This week all we did was wrap our midterm presentation as well as prep for the engineering expo. We had to create a video of our demo. We also haven't ran into any issues yet. Next we simply await instructions on our next assignment from Kevin.
 
 **Week 8**
+
 This week we didn't do any work regarding the project itself. All we did was start creating a template for our final written document as well as e-mail our client about the expo. No problems so far. We plan on just chipping away at the final report to try and get it done early.
 
 _If you were to redo the project from Fall term, what would you tell yourself?_
